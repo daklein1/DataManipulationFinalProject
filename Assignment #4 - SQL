@@ -1,0 +1,199 @@
+USE WAREHOUSE dklein_wh;
+
+USE DATABASE SQL_HW_DB;
+
+USE SCHEMA PUBLIC;
+
+SHOW TABLES;
+
+--Section 1
+
+--Q1
+SELECT
+    a1.MusicActs AS MusicActs1,
+    a2.MusicActs AS MusicActs2
+FROM Acts1 a1
+FULL OUTER JOIN Acts2 a2
+    ON a1.MusicActs = a2.MusicActs;
+
+--Q2
+SELECT a1.MusicActs AS MusicActs1, a2.MusicActs AS MusicActs2
+FROM Acts1 a1
+LEFT JOIN Acts2 a2 ON a1.MusicActs = a2.MusicActs
+
+UNION
+
+SELECT a1.MusicActs AS MusicActs1, a2.MusicActs AS MusicActs2
+FROM Acts1 a1
+RIGHT JOIN Acts2 a2 ON a1.MusicActs = a2.MusicActs;
+
+
+--Q3
+SELECT a1.MusicActs AS MusicActs1, a2.MusicActs AS MusicActs2
+FROM Acts1 a1
+INNER JOIN Acts2 a2 ON a1.MusicActs = a2.MusicActs
+
+UNION ALL
+
+SELECT a1.MusicActs AS MusicActs1, NULL AS MusicActs2
+FROM Acts1 a1
+WHERE a1.MusicActs NOT IN (SELECT MusicActs FROM Acts2)
+
+UNION ALL
+
+SELECT NULL AS MusicActs1, a2.MusicActs AS MusicActs2
+FROM Acts2 a2
+WHERE a2.MusicActs NOT IN (SELECT MusicActs FROM Acts1);
+
+--section 2
+
+--Q1
+SELECT Make
+FROM (
+    SELECT Make, COUNT(*) AS null_count
+    FROM Cars
+    WHERE Model IS NULL
+    GROUP BY Make
+) sub
+WHERE null_count >= 2;
+
+--Q2
+SELECT Make
+FROM Cars
+WHERE Model IS NULL
+GROUP BY Make
+HAVING COUNT(*) >= 2;
+
+--Q3
+SELECT Make
+FROM Cars
+GROUP BY Make
+HAVING SUM(CASE WHEN Model IS NULL THEN 1 ELSE 0 END) >= 2;
+
+--section 3
+
+--Q1
+SELECT 
+    AVG(SIZE) AS mean_size,
+    MAX(SIZE) - MIN(SIZE) AS range_size
+FROM Clothes;
+
+--Q2
+SELECT SIZE AS mode_size
+FROM Clothes
+GROUP BY SIZE
+ORDER BY COUNT(*) DESC
+LIMIT 1;
+
+--Q3
+SELECT PERCENTILE_CONT(0.5) WITHIN GROUP (ORDER BY SIZE) AS median_size
+FROM Clothes;
+
+--Q4
+WITH ntiled AS (
+    SELECT SIZE, NTILE(2) OVER (ORDER BY SIZE) AS tile
+    FROM Clothes
+),
+boundaries AS (
+    SELECT MAX(SIZE) AS boundary FROM ntiled WHERE tile = 1
+    UNION ALL
+    SELECT MIN(SIZE) AS boundary FROM ntiled WHERE tile = 2
+)
+SELECT AVG(boundary) AS median_size FROM boundaries;
+
+--Q5
+WITH numbered AS (
+    SELECT 
+        SIZE,
+        ROW_NUMBER() OVER (ORDER BY SIZE) AS rn,
+        COUNT(*) OVER () AS total
+    FROM Clothes
+)
+SELECT AVG(SIZE) AS median_size
+FROM numbered
+WHERE rn IN (FLOOR((total + 1) / 2.0), CEIL((total + 1) / 2.0));
+
+--Section 4
+
+-- Q1
+SELECT COUNT(DISTINCT SURNAME) AS distinct_player_names
+FROM Players;
+
+-- Q2
+SELECT TEAM, POSITION, COUNT(*) AS player_count
+FROM Players
+GROUP BY TEAM, POSITION
+ORDER BY TEAM, POSITION;
+
+-- Q3
+SELECT TEAM, SUM(MINUTES) AS total_minutes
+FROM Players
+GROUP BY TEAM
+ORDER BY total_minutes DESC
+LIMIT 1;
+
+-- Q4
+SELECT TEAM
+FROM Teams
+WHERE (GOALSFOR - GOALSAGAINST) > (YELLOWCARDS + REDCARDS);
+
+-- Q5
+SELECT TEAM, SUM(SAVES) AS total_saves
+FROM Players
+WHERE TEAM IN (SELECT TEAM FROM Teams WHERE DRAWS > 0)
+GROUP BY TEAM
+ORDER BY TEAM;
+
+
+-- Q6
+WITH ranked_teams AS (
+    SELECT 
+        TEAM,
+        WINS,
+        LOSSES,
+        LEAD(WINS) OVER (ORDER BY TEAM) AS next_wins,
+        LEAD(LOSSES) OVER (ORDER BY TEAM) AS next_losses
+    FROM Teams
+)
+SELECT TEAM
+FROM ranked_teams
+WHERE WINS > next_wins AND LOSSES < next_losses;
+
+-- Q7
+SELECT t.TEAM, t.GOALSFOR / NULLIF(SUM(p.PASSES), 0) AS goals_per_pass
+FROM Teams t
+JOIN Players p ON t.TEAM = p.TEAM
+GROUP BY t.TEAM, t.GOALSFOR
+ORDER BY goals_per_pass DESC
+LIMIT 1 OFFSET 2;
+
+-- Q8
+SELECT PERCENTILE_CONT(0.5) WITHIN GROUP (ORDER BY total_shots) AS median_team_shots
+FROM (
+    SELECT TEAM, SUM(SHOTS) AS total_shots
+    FROM Players
+    GROUP BY TEAM
+) sub;
+
+-- Q9
+SELECT PERCENTILE_CONT(0.5) WITHIN GROUP (ORDER BY SHOTS) AS median_player_shots
+FROM Players;
+
+-- Q10
+WITH ranked AS (
+    SELECT 
+        TEAM,
+        WINS,
+        DRAWS,
+        LOSSES,
+        NTILE(2) OVER (ORDER BY RANKING) AS half
+    FROM Teams
+)
+SELECT 
+    CASE WHEN half = 1 THEN 'Top Half' ELSE 'Bottom Half' END AS group_name,
+    SUM(WINS) AS total_wins,
+    SUM(DRAWS) AS total_draws,
+    SUM(LOSSES) AS total_losses
+FROM ranked
+GROUP BY half
+ORDER BY half;

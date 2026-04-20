@@ -1,0 +1,145 @@
+YEAR,MONTH,EVENT_TYPE,EVENT_COUNT,TOTAL_INJURIES,TOTAL_DEATHS,TOTAL_DAMAGE_USD,HAS_TORNADO,HAS_FLOOD,HAS_EXTREME_HEAT,HAS_EXTREME_COLD
+2015,2,Heavy Snow,2,0,0,0.0,False,False,False,True
+2015,3,Hail,2,0,0,0.0,False,False,False,False
+2015,4,Flash Flood,1,0,0,0.0,False,True,False,False
+2015,4,Hail,5,0,0,0.0,False,False,False,False
+2015,4,Thunderstorm Wind,3,0,0,0.0,False,False,False,False
+2015,5,Thunderstorm Wind,1,0,0,0.0,False,False,False,False
+2015,6,Hail,2,0,0,0.0,False,False,False,False
+2015,6,Thunderstorm Wind,1,0,0,0.0,False,False,False,False
+2015,7,Excessive Heat,6,92,0,0.0,False,False,True,False
+2015,7,Thunderstorm Wind,3,0,0,0.0,False,False,False,False
+2015,8,Flash Flood,1,0,0,0.0,False,True,False,False
+2015,8,Thunderstorm Wind,1,0,0,0.0,False,False,False,False
+2015,12,Flash Flood,3,0,0,0.0,False,True,False,False
+2015,12,Flood,1,0,0,235000000.0,False,True,False,False
+2016,1,Flood,1,0,0,0.0,False,True,False,False
+2016,4,Hail,9,0,0,0.0,False,False,False,False
+2016,4,Thunderstorm Wind,4,0,0,0.0,False,False,False,False
+2016,5,Hail,6,0,0,0.0,False,False,False,False
+2016,5,Thunderstorm Wind,3,0,0,1000000.0,False,False,False,False
+2016,6,Heat,5,39,2,0.0,False,False,True,False
+2016,6,Thunderstorm Wind,1,0,0,0.0,False,False,False,False
+2016,7,Excessive Heat,2,70,1,0.0,False,False,True,False
+2016,7,Thunderstorm Wind,5,0,0,0.0,False,False,False,False
+2016,8,Flash Flood,2,0,0,0.0,False,True,False,False
+2016,9,Heat,2,7,0,0.0,False,False,True,False
+2017,1,Ice Storm,2,0,0,0.0,False,False,False,True
+2017,2,Hail,2,0,0,0.0,False,False,False,False
+2017,3,Hail,1,0,0,0.0,False,False,False,False
+2017,4,Flood,1,0,0,0.0,False,True,False,False
+2017,4,Hail,1,0,0,0.0,False,False,False,False
+2017,4,Thunderstorm Wind,1,0,0,0.0,False,False,False,False
+2017,5,Flood,1,0,0,0.0,False,True,False,False
+2017,5,Hail,1,0,0,0.0,False,False,False,False
+2017,5,Thunderstorm Wind,3,0,0,0.0,False,False,False,False
+2017,6,Thunderstorm Wind,2,0,0,0.0,False,False,False,False
+2017,7,Excessive Heat,2,51,0,0.0,False,False,True,False
+2017,7,Hail,2,0,0,0.0,False,False,False,False
+2017,7,Heat,2,30,0,0.0,False,False,True,False
+2017,7,Thunderstorm Wind,2,0,0,0.0,False,False,False,False
+2017,9,Heat,1,0,1,0.0,False,False,True,False
+2017,10,Hail,1,0,0,0.0,False,False,False,False
+2017,10,Thunderstorm Wind,1,2,0,0.0,False,False,False,False
+2017,11,Hail,4,0,0,0.0,False,False,False,False
+2017,11,Thunderstorm Wind,2,0,0,0.0,False,False,False,False
+2018,4,Hail,2,0,0,0.0,False,False,False,False
+2018,4,Thunderstorm Wind,1,0,0,0.0,False,False,False,False
+2018,5,Hail,4,0,0,0.0,False,False,False,False
+2018,5,Thunderstorm Wind,4,1,0,0.0,False,False,False,False
+2018,6,Excessive Heat,4,75,0,0.0,False,False,True,False
+2018,6,Hail,1,0,0,0.0,False,False,False,False
+2018,6,Thunderstorm Wind,6,0,0,0.0,False,False,False,False
+2018,7,Excessive Heat,2,7,0,0.0,False,False,True,False
+2018,7,Hail,1,0,0,0.0,False,False,False,False
+2018,7,Heat,4,94,0,0.0,False,False,True,False
+2018,7,Thunderstorm Wind,3,0,0,0.0,False,False,False,False
+2018,8,Excessive Heat,2,7,0,0.0,False,False,True,False
+2018,8,Flash Flood,1,0,0,0.0,False,True,False,False
+2018,8,Hail,1,0,0,0.0,False,False,False,False
+2018,8,Heat,2,8,0,0.0,False,False,True,False
+2018,9,Lightning,1,0,0,50000.0,False,False,False,False
+2018,11,Heavy Snow,2,0,0,0.0,False,False,False,True
+2019,1,Heavy Snow,2,0,0,0.0,False,False,False,True
+2019,3,Hail,1,0,0,0.0,False,False,False,False
+2019,3,High Wind,2,0,0,0.0,False,False,False,False
+2019,4,Hail,1,0,0,0.0,False,False,False,False
+2019,5,Flash Flood,1,0,0,0.0,False,True,False,False
+2019,5,Hail,1,0,0,0.0,False,False,False,False
+2019,5,Thunderstorm Wind,4,0,0,0.0,False,False,False,False
+2019,6,Flash Flood,1,0,0,0.0,False,True,False,False
+2019,6,Hail,5,0,0,0.0,False,False,False,False
+2019,6,Thunderstorm Wind,6,0,0,0.0,False,False,False,False
+2019,7,Flash Flood,2,0,0,0.0,False,True,False,False
+2019,7,Hail,1,0,0,0.0,False,False,False,False
+2019,7,Heat,2,59,0,0.0,False,False,True,False
+2019,7,Thunderstorm Wind,2,0,0,0.0,False,False,False,False
+2019,8,Flash Flood,4,0,0,100000.0,False,True,False,False
+2019,8,Hail,1,0,0,0.0,False,False,False,False
+2019,8,Thunderstorm Wind,5,0,0,0.0,False,False,False,False
+2019,11,High Wind,2,0,0,0.0,False,False,False,False
+2019,12,Winter Storm,2,0,0,0.0,False,False,False,True
+2020,3,Hail,1,0,0,0.0,False,False,False,False
+2020,4,Thunderstorm Wind,1,0,0,0.0,False,False,False,False
+2020,6,Flash Flood,1,0,0,0.0,False,True,False,False
+2020,7,Flash Flood,1,0,0,0.0,False,True,False,False
+2020,7,Hail,1,0,0,0.0,False,False,False,False
+2020,7,Lightning,1,3,1,0.0,False,False,False,False
+2020,7,Thunderstorm Wind,3,0,0,0.0,False,False,False,False
+2020,8,Flash Flood,4,0,0,0.0,False,True,False,False
+2020,8,Lightning,1,0,0,50000.0,False,False,False,False
+2020,8,Thunderstorm Wind,3,0,0,0.0,False,False,False,False
+2020,11,Thunderstorm Wind,1,0,0,0.0,False,False,False,False
+2021,2,Heavy Snow,2,0,0,0.0,False,False,False,True
+2021,3,Hail,1,0,0,0.0,False,False,False,False
+2021,5,Hail,1,0,0,0.0,False,False,False,False
+2021,5,Thunderstorm Wind,1,0,0,0.0,False,False,False,False
+2021,6,Thunderstorm Wind,1,0,0,0.0,False,False,False,False
+2021,7,Flash Flood,1,0,0,30000.0,False,True,False,False
+2021,7,Hail,1,0,0,0.0,False,False,False,False
+2021,7,Thunderstorm Wind,4,0,0,36000.0,False,False,False,False
+2021,8,Excessive Heat,2,19,0,0.0,False,False,True,False
+2021,8,Flash Flood,1,0,0,20000.0,False,True,False,False
+2021,8,Lightning,1,0,0,30000.0,False,False,False,False
+2021,8,Thunderstorm Wind,6,0,0,33000.0,False,False,False,False
+2021,9,Thunderstorm Wind,1,0,0,0.0,False,False,False,False
+2021,12,Hail,1,0,0,0.0,False,False,False,False
+2021,12,Thunderstorm Wind,2,0,0,20000.0,False,False,False,False
+2021,12,Tornado,2,0,0,0.0,True,False,False,False
+2022,2,Heavy Snow,2,0,0,0.0,False,False,False,True
+2022,5,Thunderstorm Wind,5,0,0,50000.0,False,False,False,False
+2022,5,Tornado,4,0,0,120000.0,True,False,False,False
+2022,6,Thunderstorm Wind,3,0,0,80000.0,False,False,False,False
+2022,7,Flash Flood,4,0,2,135000000.0,False,True,False,False
+2022,8,Flash Flood,2,0,0,325000.0,False,True,False,False
+2022,8,Hail,1,0,0,0.0,False,False,False,False
+2022,8,Thunderstorm Wind,4,0,0,49000.0,False,False,False,False
+2022,12,Winter Storm,2,0,0,0.0,False,False,False,True
+2023,3,Thunderstorm Wind,3,0,0,40000.0,False,False,False,False
+2023,4,Flash Flood,1,0,0,0.0,False,True,False,False
+2023,4,Hail,3,0,0,0.0,False,False,False,False
+2023,4,Thunderstorm Wind,7,0,0,20000.0,False,False,False,False
+2023,4,Tornado,1,0,0,0.0,True,False,False,False
+2023,5,Flash Flood,2,0,0,0.0,False,True,False,False
+2023,5,Hail,3,0,0,0.0,False,False,False,False
+2023,6,Hail,9,0,0,0.0,False,False,False,False
+2023,6,Thunderstorm Wind,4,0,0,0.0,False,False,False,False
+2023,7,Excessive Heat,2,50,0,0.0,False,False,True,False
+2023,7,Flash Flood,1,0,0,0.0,False,True,False,False
+2023,7,Hail,2,0,0,0.0,False,False,False,False
+2023,7,Thunderstorm Wind,12,0,2,500000.0,False,False,False,False
+2023,8,Excessive Heat,2,87,0,0.0,False,False,True,False
+2023,8,Thunderstorm Wind,1,0,0,0.0,False,False,False,False
+2023,9,Hail,1,0,0,0.0,False,False,False,False
+2024,2,Heavy Snow,2,0,0,0.0,False,False,False,True
+2024,3,Hail,6,0,0,0.0,False,False,False,False
+2024,3,Tornado,1,0,0,0.0,True,False,False,False
+2024,4,Flash Flood,1,0,0,1000.0,False,True,False,False
+2024,4,Hail,4,0,0,1000000.0,False,False,False,False
+2024,4,Thunderstorm Wind,3,0,0,620000.0,False,False,False,False
+2024,4,Tornado,2,0,0,100000.0,True,False,False,False
+2024,5,Hail,3,0,0,0.0,False,False,False,False
+2024,5,Thunderstorm Wind,3,0,0,20000.0,False,False,False,False
+2024,5,Tornado,1,0,0,30000.0,True,False,False,False
+2024,11,Flash Flood,2,0,2,260000.0,False,True,False,False
+2024,11,Flood,1,0,0,50000.0,False,True,False,False
